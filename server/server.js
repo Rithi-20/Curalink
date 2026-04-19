@@ -10,12 +10,8 @@ const PORT = process.env.PORT || 8080;
 
 // Middleware
 app.use(cors({
-  origin: [
-    'http://localhost:5173',
-    'http://localhost:3000',
-    process.env.CLIENT_URL || '*'
-  ],
-  methods: ['GET', 'POST', 'PUT', 'DELETE'],
+  origin: true, // Auto-allows any Vercel/localhost origin dynamically, no string matching errors!
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
   credentials: true
 }));
 app.use(express.json({ limit: '10mb' }));

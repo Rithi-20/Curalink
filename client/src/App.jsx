@@ -181,7 +181,7 @@ function App() {
 
   if (view === 'landing') {
     return (
-      <div className="h-screen bg-white text-slate-900 flex flex-col items-center justify-center relative overflow-hidden font-sans">
+      <div className="min-h-screen py-12 bg-white text-slate-900 flex flex-col items-center justify-center relative overflow-x-hidden font-sans">
         <style>{globalStyles}</style>
         <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-blue-50 blur-[120px] rounded-full" />
         <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-indigo-50 blur-[120px] rounded-full" />
@@ -213,7 +213,7 @@ function App() {
 
   if (view === 'login') {
     return (
-      <div className="h-screen bg-slate-50 flex flex-col items-center justify-center p-6 font-sans">
+      <div className="min-h-screen py-12 bg-slate-50 flex flex-col items-center justify-center p-6 font-sans">
         <style>{globalStyles}</style>
         <button onClick={() => setView('landing')} className="mb-8 flex items-center gap-2 text-slate-400 font-bold hover:text-blue-600 transition-colors uppercase text-[10px] tracking-widest leading-none cursor-pointer">
             <ArrowLeft className="w-4 h-4" /> Back to Home
